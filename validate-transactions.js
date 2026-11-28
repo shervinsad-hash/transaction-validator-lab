@@ -36,7 +36,7 @@ function validateTransactions(transactions) {
     }
 
     if (typeof amount !== "number" || !Number.isFinite(amount) || amount <= 0) {
-      recordErrors.push("amount must be a positive finite number");
+      recordErrors.push("amount must be finite and greater than zero.");
     }
 
     if (typeof currency !== "string" || !/^[A-Z]{3}$/.test(currency)) {
